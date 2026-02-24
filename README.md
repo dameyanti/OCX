@@ -1,0 +1,5 @@
+Automation Testing Aplikasi OCX
+
+Repository ini berisi project automation testing untuk aplikasi OCX yang sedang saya pelajari. Project ini dibuat menggunakan Python dengan Selenium WebDriver dan Pytest sebagai test runner. Saat ini saya masih dalam tahap awal mempelajari role dan alur sistem pada aplikasi OCX, sehingga automation yang sudah dibuat baru mencakup pengujian fitur login. Pengujian login dilakukan untuk memvalidasi input username dan password, memastikan user dapat berhasil masuk ke sistem dengan credential yang valid, serta menampilkan pesan error ketika credential tidak sesuai.
+
+Project ini dibuat sebagai bagian dari proses pembelajaran saya dalam memahami automation testing, penerapan Page Object Model (POM), penggunaan locator yang tepat, serta penerapan explicit wait agar script lebih stabil. Ke depannya, saya akan terus mengembangkan automation ini dengan menambahkan test case untuk menu, role user, form validation, serta skenario positif dan negatif lainnya sesuai dengan pemahaman saya terhadap bisnis proses di aplikasi OCX.
